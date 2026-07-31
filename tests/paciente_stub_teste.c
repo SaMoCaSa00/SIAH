@@ -12,8 +12,6 @@
 #include <stdlib.h>
 #include <string.h>
 
-Paciente* paciente_stub_criar(const char* nome, const char* cpf, int prontuario);
-
 struct Paciente {
     char nome[64];
     char cpf[16];
